@@ -13,8 +13,8 @@ Source: linkId codes; target: profile identifiers (CodeSystem cvd-questionnaire-
 
 Aligned with DSTU1 data structures.
 
-In DSTU1, the CarePlan used inline `<goal>` elements with extensions for target values and
-`<activity>` elements for lifestyle interventions. In R5:
+In DSTU1, the CarePlan used inline `goal` elements with extensions for target values and
+`activity` elements for lifestyle interventions. In R5:
 
 - **Goals** are referenced via `CarePlan.goal` pointing to standalone `Goal` resources
   (or contained inline). Goal types: LDL target, BP target, BMI target, weight loss ≥5%.
